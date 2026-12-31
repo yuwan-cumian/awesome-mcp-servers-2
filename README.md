@@ -323,6 +323,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 <br />
 
+- [SocialGrid API](https://github.com/yuwan-cumian/socialgrid-mcp-server) - Cookie-free public Instagram (Reels save_count, emails, Account Based-In country), Meta Ad Library (EU DSA), LinkedIn & Facebook MCP server (hosted Remote HTTP `https://api.socialgridapi.social/mcp` + zero-dep stdio).
 ## 🎮 <a name="gaming"></a>Gaming
 
 > Gaming data and Game Development tools.
